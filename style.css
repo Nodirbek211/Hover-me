@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #e8e8e8;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card1 {
+    background-color: red;
+    width: 400px;
+    height: 200px;
+    border-radius: 20px;
+}
+
+.card2 {
+    background-color: rgb(0, 94, 255);
+    width: 400px;
+    height: 200px;
+     border-radius: 20px;
+}
+
+.card3 {
+    background-color:   rgb(0, 255, 76);
+    width: 400px;
+    height: 200px;
+     border-radius: 20px;
+}
+
+.card1, .card2, .card3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+h1,p{
+    color: white;
+}
+
+.card1, .card2, .card3 {
+    transition: 1.2s;
+}
+
+.cards:has(.card1:hover) .card2,
+.cards:has(.card1:hover) .card3 {
+    filter: blur(8px);
+}
+
+.cards:has(.card2:hover) .card1,
+.cards:has(.card2:hover) .card3 {
+    filter: blur(8px);
+}
+
+.cards:has(.card3:hover) .card1,
+.cards:has(.card3:hover) .card2 {
+    filter: blur(8px);
+}
+
+
+.card1, .card2, .card3 {
+    transition: 400ms;
+}
+
+.card1:hover {
+    transform: scale(1.1);
+}
+
+.cards:has(.card1:hover) .card2,
+.cards:has(.card1:hover) .card3 {
+    transform: scale(0.9);
+}
+
+.card2:hover {
+    transform: scale(1.1);
+}
+
+.cards:has(.card2:hover) .card1,
+.cards:has(.card2:hover) .card3 {
+    transform: scale(0.9);
+}
+
+.card3:hover{
+    transform: scale(1.1);
+}
+
+.cards:has(.card3:hover) .card1,
+.cards:has(.card3:hover) .card2{
+    transform: scale(0.9);
+}
